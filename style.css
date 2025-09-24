@@ -1,0 +1,274 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+.main{
+     width: 100%;
+    height: 800px;
+    background-image: url("web-development-coding-programming-internet-technology-business-concept-web-development-coding-programming-internet-technology-122084136.webp");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.logo {
+  color: rgb(243, 131, 79);
+  font-size: 30px;
+  font-family: Arial;
+  padding-left: 20px;
+  padding-top: 10px;
+}
+
+.navber{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+}
+
+.navber ul li{
+    list-style: none;
+    justify-content: center;
+    display: inline;
+    padding: 50px;
+}
+
+.navber ul li a{
+    font-family: Arial;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    color: #fff;
+    transition: 3s;
+}
+ul li a:hover{
+    color: orange;
+}
+
+.navber a{
+    font-weight: 400px;
+    text-decoration: none;
+    color: blue;
+}
+
+/* .button{
+    font-weight: 500px;
+    text-decoration: none;
+    color: blueviolet;
+} */
+
+.button{
+    background-color: aqua;
+    color: #b47a1d;
+    padding: 10px 20px;
+    border-radius: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 4px #9c8b17;
+}
+.search {
+  display: flex;
+  align-items: center;
+}
+
+.srch {
+  height: 35px;
+  width: 180px;
+  padding: 0 10px;
+  border: 1px solid orange;
+  border-right: none;
+  border-radius: 5px 0 0 5px;
+  background: #aac5fa;
+  color: rgb(36, 36, 35);
+}
+
+
+.btn {
+  height: 35px;
+  padding: 0 15px;
+  background: orange;
+  border: none;
+  border-radius: 0 5px 5px 0;
+  cursor: pointer;
+}
+
+
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 50px;
+    flex-wrap: wrap;
+}
+.hero-text {
+  max-width: 50%;
+}
+
+.hero-text h1 {
+  font-size: 50px;
+  line-height: 1.2;
+  font-weight: bold;
+  color: rgb(237, 191, 134);
+}
+
+.par{
+    color: #fff;
+}
+
+.cn {
+  width: 140px;
+  height: 40px;
+  background: orange;
+  border-radius: 5px;
+  border: none;
+  margin-bottom: 5px;
+  margin-left: 10px;
+  font-size: 14px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.cn a {
+  text-decoration: none;
+  color: #060606;
+  transition: .3s ease;
+}
+
+.cn a:hover{
+    background: #fff;
+    color: orange;
+}
+
+.form{
+    width: 280px;
+    height: 395px;
+    background: linear-gradient(to top, rgba(0,0,0,0.8)50%,rgba(0,0,0,0.8)50%);
+    position: absolute;
+    top: 200px;
+    left: 870px;
+    border-radius: 10px;
+    padding: 25px;
+}
+
+
+.form h2{
+width: 220px;
+font-family: sans-serif;
+text-align: center;
+color: orange;
+font-size: 22px;
+background-color: #fff;
+border: 10px;
+margin: 2px;
+padding: 8px;
+}
+
+
+.form input{
+  width: 240;
+  height: 35px;
+  background: transparent;
+  border-bottom: 1px solid orange;
+  border-top: none;
+  border-right: none;
+  border-right: none;
+  color: aliceblue;
+  font-size: 15px;
+  letter-spacing: 1px;
+  margin-top: 30px;
+  font-family: sans-serif;
+}
+
+.form input:focus{
+  outline: none;
+
+}
+
+
+::placeholder{
+  color: #fff;
+  font-family: Arial;
+}
+
+.btnn{
+  width: 220px;
+  height: 35px;
+  background: orange;
+  border: none;
+  margin-top: 20px;
+  font-size: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #fff;
+  text-decoration: 0.4s ease;
+
+}
+
+.btnn:hover{
+  background: #fff;
+  color: orange;
+}
+
+.btnn a{
+  text-decoration: none;
+  color: #060606;
+  font-weight: bold;
+}
+
+.form .link{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 17px;
+  padding-top: 20px;
+  text-align: center;
+  color: #fff;
+
+}
+
+.form .link a{
+  text-decoration: none;
+  color: orange;
+}
+
+
+.liw {
+  margin-top: 15px;
+  font-size: 14px;
+  color: white;
+  text-align: center;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.social-icons a {
+  text-decoration: none;
+  color: white;
+  padding: 12px 15px;
+  border-radius: 50%;
+  font-size: 10px;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.facebook {
+  background: #3b5998;
+}
+.google {
+  background: #db4437;
+}
+.twitter {
+  background: #1da1f2;
+}
+
+.social-icons a:hover {
+  transform: scale(1.1);
+  opacity: 0.9;
+}
+
+
+    
